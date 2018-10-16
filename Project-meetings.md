@@ -1,10 +1,17 @@
 # Wednesday 24th October 2018
+
 ##Agenda
+
 * database server and python library
+
+
+***
+
 
 # Tuesday 16th October 2018
 
 ## Agenda
+
 * Introductions and roles
 * Project name
 * Github
