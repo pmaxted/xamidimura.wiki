@@ -9,3 +9,4 @@
 
 ## Actions
 * PM - invite all to share google calendar
+* Laptop for Dan and/or Nikki?
