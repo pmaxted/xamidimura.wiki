@@ -4,24 +4,26 @@
 
 * Hardware update - PM
 * Progress on software - Jess, Nikki, Dan
- * Jess - serial command stuff, good progress
- * Nikki - we have a synthetic catalogue for testing scheduler
- * Dan - made a start on TRAPPIST image analysis/photutils
+    * Jess - serial command stuff, good progress
+    * Nikki - we have a synthetic catalogue for testing scheduler
+    * Dan - made a start on TRAPPIST image analysis/photutils
 
 * database server and python library - any progress?
- - Jess has tries sqllite
+    * Jess has tried sqllite
 
 * github
+    * Jess will put some code on for people to look at
 
 * Other business
- Jess has tried out the python logging library with her code
+    * Jess has tried out the python logging library with her code
 
-* Laptop for Dan and/or Nikki? Not needed (yet)?
+* Laptop for Dan and/or Nikki? 
+    * Not needed (yet)?
 
 
 ## Actions
 * Jess - start putting stuff on github (with unittests?) - by next Wednesday
-* 
+
 
 ***
 
